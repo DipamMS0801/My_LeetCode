@@ -5,47 +5,29 @@ public:
 
         int n = nums.size();
 
-        long long totalSum = 0;
-
-        // Step 1: Calculate total sum
-        for(int i = 0; i < n; i++) {
-            totalSum += nums[i];
+        long long sum=0;
+        for(int i = 0; i<n; i++){
+            sum+=nums[i];
         }
 
-        long long leftSum = 0;
-        long long mini = LLONG_MAX;
+        long long LS=0, RS=0;
+        int result = INT_MAX, index=-1;
+        for(int i = 0; i<n; i++){
+            LS+=nums[i];
+            RS=sum-LS;
 
-        int index = 0;
+            int n1=i+1;
+            int n2=n-n1;
+            long long left_avg=LS/n1;
+            long long right_avg = (i==n-1) ? 0 : RS/n2;
+            int diff = abs(left_avg - right_avg);
 
-        // Step 2: Traverse the array
-        for(int i = 0; i < n; i++) {
-
-            // Calculate left sum
-            leftSum += nums[i];
-
-            // Calculate left average
-            long long leftAvg = leftSum / (i + 1);
-
-            // Calculate right sum
-            long long rightSum = totalSum - leftSum;
-
-            // Calculate right average
-            long long rightAvg = 0;
-
-            if(i != n - 1) {
-                rightAvg = rightSum / (n - i - 1);
-            }
-
-            // Calculate average difference
-            long long diff = abs(leftAvg - rightAvg);
-
-            // Update minimum difference
-            if(diff < mini) {
-                mini = diff;
+            if(result>diff){
+                result = diff;
                 index = i;
-            }
+            } 
         }
-
         return index;
+
     }
 };
