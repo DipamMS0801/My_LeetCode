@@ -15,14 +15,14 @@ public:
     //     }
     //    }
 
-    for(int i = 0; i<n; i++){
-        int idx=abs(nums[i])-1;
+    for(int i = 0; i < n; i++){
+        int idx=abs(nums[i]) - 1;
 
-        if(nums[idx]<0){
+        if(nums[idx] < 0){
             ans.push_back(abs(nums[i]));
         }
         else{
-            nums[idx]=-nums[idx];
+            nums[idx] = -nums[idx];
         }
     }
        return ans;
