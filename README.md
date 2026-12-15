@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/DipamMS0801/My_LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/DipamMS0801/My_LeetCode/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/DipamMS0801/My_LeetCode/tree/master/0043-multiply-strings) |
 | [0292-nim-game](https://github.com/DipamMS0801/My_LeetCode/tree/master/0292-nim-game) |
 | [0371-sum-of-two-integers](https://github.com/DipamMS0801/My_LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0445-add-two-numbers-ii](https://github.com/DipamMS0801/My_LeetCode/tree/master/0445-add-two-numbers-ii) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/DipamMS0801/My_LeetCode/tree/master/0043-multiply-strings) |
 | [1929-concatenation-of-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/DipamMS0801/My_LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2295-replace-elements-in-an-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/DipamMS0801/My_LeetCode/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/DipamMS0801/My_LeetCode/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/DipamMS0801/My_LeetCode/tree/master/0058-length-of-last-word) |
 | [0387-first-unique-character-in-a-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DipamMS0801/My_LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
