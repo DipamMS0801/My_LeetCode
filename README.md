@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/DipamMS0801/My_LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/DipamMS0801/My_LeetCode/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/DipamMS0801/My_LeetCode/tree/master/0043-multiply-strings) |
+| [0066-plus-one](https://github.com/DipamMS0801/My_LeetCode/tree/master/0066-plus-one) |
 | [0292-nim-game](https://github.com/DipamMS0801/My_LeetCode/tree/master/0292-nim-game) |
 | [0371-sum-of-two-integers](https://github.com/DipamMS0801/My_LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0445-add-two-numbers-ii](https://github.com/DipamMS0801/My_LeetCode/tree/master/0445-add-two-numbers-ii) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/DipamMS0801/My_LeetCode/tree/master/0001-two-sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0066-plus-one](https://github.com/DipamMS0801/My_LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/DipamMS0801/My_LeetCode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/DipamMS0801/My_LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/DipamMS0801/My_LeetCode/tree/master/0085-maximal-rectangle) |
