@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/DipamMS0801/My_LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/DipamMS0801/My_LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/DipamMS0801/My_LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/DipamMS0801/My_LeetCode/tree/master/2256-minimum-average-difference) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/DipamMS0801/My_LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/DipamMS0801/My_LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0905-sort-array-by-parity](https://github.com/DipamMS0801/My_LeetCode/tree/master/0905-sort-array-by-parity) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/DipamMS0801/My_LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3884-first-matching-character-from-both-ends](https://github.com/DipamMS0801/My_LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/DipamMS0801/My_LeetCode/tree/master/3983-subsequence-after-one-replacement) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DipamMS0801/My_LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/DipamMS0801/My_LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/DipamMS0801/My_LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2351-first-letter-to-appear-twice](https://github.com/DipamMS0801/My_LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/DipamMS0801/My_LeetCode/tree/master/2409-count-days-spent-together) |
