@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/DipamMS0801/My_LeetCode/tree/master/0496-next-greater-element-i) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/DipamMS0801/My_LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/DipamMS0801/My_LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1844-replace-all-digits-with-characters](https://github.com/DipamMS0801/My_LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DipamMS0801/My_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2262-total-appeal-of-a-string](https://github.com/DipamMS0801/My_LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/DipamMS0801/My_LeetCode/tree/master/2301-match-substring-after-replacement) |
